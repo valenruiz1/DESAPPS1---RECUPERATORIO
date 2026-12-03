@@ -9,4 +9,8 @@ Un operador consulta la última ronda de robots de servicio y abre una ficha. El
 3. Tocá Actualizar flota. Deben aparecer tres unidades. Abrí G1-02 y verificá Recepción, 76 %. En el AVD, Extended controls → Virtual sensors permite variar la inclinación del teléfono.
 4. Para cambiar de ronda, detené el servidor con Ctrl+C y reinicialo con el argumento b, invalida o vacia. Actualizá desde el móvil. Con el servidor detenido podés ensayar desconexión. Restablecé la ronda a antes de empezar.
 
+## Ejercicio 1
+
+Se agregó **Solo batería baja**: muestra únicamente robots con menos de 30 % y actualiza el contador. Al desactivarlo vuelve la lista completa, incluso sin conexión. El filtro queda guardado en el ViewModel para conservarse al rotar la pantalla.
+
 La API GET /fleet devuelve un arreglo JSON con id, sector y battery (entero porcentual). Cada respuesta representa el conjunto completo del momento. El cliente reemplaza su copia SQLite al actualizar. En cada arranque muestra la copia local. No se requiere robot físico, clave ni cuenta.
